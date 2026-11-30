@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-27T03:37:58.170Z",
+  "generatedAt": "2026-11-30T02:42:41.598Z",
   "policyVersion": 2,
   "publicRepositoriesOnly": true,
   "summary": {
@@ -436,7 +436,7 @@
         "writing-knowledge"
       ],
       "createdAt": "2026-08-14",
-      "updatedAt": "2026-11-02",
+      "updatedAt": "2026-11-30",
       "hasLiveUrl": false,
       "artifactStatus": "extension-no-public-url-expected",
       "artifactReviewNeeded": false,
@@ -637,7 +637,7 @@
       "reasons": [],
       "families": [],
       "createdAt": "2026-05-31",
-      "updatedAt": "2026-11-25",
+      "updatedAt": "2026-11-30",
       "hasLiveUrl": true,
       "artifactStatus": "live-url-recorded",
       "artifactReviewNeeded": false,
