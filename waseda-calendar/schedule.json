@@ -1,7 +1,7 @@
 {
   "name": "早稲田大学ア式蹴球部（男子TOP）",
   "year": 2026,
-  "updatedAt": "2026-11-30T17:49:53+09:00",
+  "updatedAt": "2026-12-02T01:25:46+09:00",
   "pastWindowDays": 14,
   "futureWindowDays": 60,
   "events": [
@@ -572,7 +572,7 @@
     "https://www.jufa-kanto.jp/league/"
   ],
   "audit": {
-    "calendarItemsChecked": 9,
+    "calendarItemsChecked": 6,
     "warnings": [],
     "unconfirmedFinishedLeagueMatches": [],
     "resolvedDiscrepancies": [
