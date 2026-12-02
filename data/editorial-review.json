@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T09:55:29.200Z",
+  "generatedAt": "2026-12-02T16:47:13.794Z",
   "policyVersion": 2,
   "publicRepositoriesOnly": true,
   "summary": {
@@ -209,7 +209,7 @@
         "learning-practice"
       ],
       "createdAt": "2026-08-10",
-      "updatedAt": "2026-12-01",
+      "updatedAt": "2026-12-02",
       "hasLiveUrl": true,
       "artifactStatus": "live-url-recorded",
       "artifactReviewNeeded": false,
@@ -436,7 +436,7 @@
         "writing-knowledge"
       ],
       "createdAt": "2026-08-14",
-      "updatedAt": "2026-12-01",
+      "updatedAt": "2026-12-02",
       "hasLiveUrl": false,
       "artifactStatus": "extension-no-public-url-expected",
       "artifactReviewNeeded": false,
@@ -840,7 +840,7 @@
       "reasons": [],
       "families": [],
       "createdAt": "2026-07-19",
-      "updatedAt": "2026-12-01",
+      "updatedAt": "2026-12-02",
       "hasLiveUrl": true,
       "artifactStatus": "live-url-recorded",
       "artifactReviewNeeded": false,
