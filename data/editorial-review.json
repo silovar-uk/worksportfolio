@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13T09:05:48.268Z",
+  "generatedAt": "2026-12-14T09:30:12.786Z",
   "policyVersion": 2,
   "publicRepositoriesOnly": true,
   "summary": {
@@ -354,7 +354,7 @@
       "reasons": [],
       "families": [],
       "createdAt": "2026-06-22",
-      "updatedAt": "2026-12-11",
+      "updatedAt": "2026-12-13",
       "hasLiveUrl": true,
       "artifactStatus": "live-url-recorded",
       "artifactReviewNeeded": false,
@@ -637,7 +637,7 @@
       "reasons": [],
       "families": [],
       "createdAt": "2026-05-31",
-      "updatedAt": "2026-12-08",
+      "updatedAt": "2026-12-14",
       "hasLiveUrl": true,
       "artifactStatus": "live-url-recorded",
       "artifactReviewNeeded": false,
