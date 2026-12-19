@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T01:46:35.513Z",
+  "generatedAt": "2026-12-19T00:28:45.147Z",
   "policyVersion": 2,
   "publicRepositoriesOnly": true,
   "summary": {
@@ -840,7 +840,7 @@
       "reasons": [],
       "families": [],
       "createdAt": "2026-07-19",
-      "updatedAt": "2026-12-17",
+      "updatedAt": "2026-12-18",
       "hasLiveUrl": true,
       "artifactStatus": "live-url-recorded",
       "artifactReviewNeeded": false,
