@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T01:10:11.837Z",
+  "generatedAt": "2026-12-27T00:46:19.627Z",
   "policyVersion": 2,
   "publicRepositoriesOnly": true,
   "summary": {
@@ -209,7 +209,7 @@
         "learning-practice"
       ],
       "createdAt": "2026-08-10",
-      "updatedAt": "2026-12-23",
+      "updatedAt": "2026-12-26",
       "hasLiveUrl": true,
       "artifactStatus": "live-url-recorded",
       "artifactReviewNeeded": false,
@@ -533,7 +533,7 @@
       "reasons": [],
       "families": [],
       "createdAt": "2026-04-11",
-      "updatedAt": "2026-12-25",
+      "updatedAt": "2026-12-26",
       "hasLiveUrl": true,
       "artifactStatus": "live-url-recorded",
       "artifactReviewNeeded": false,
